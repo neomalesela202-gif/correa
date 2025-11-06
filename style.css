@@ -1,0 +1,334 @@
+body{
+	background-color: #cbddf8;
+	font-family: sans-serif;
+	align-content: center;
+	color: blue;
+}
+header{
+	background-color: royalblue ;
+	color: black;
+	display: flex;
+	padding: 1rem;
+	justify-content: ;
+	align-items: center;
+}
+<nav a{
+	color: black;
+	margin-left: 1rem;
+}
+.hero{
+	background-color: white;
+	padding: 4rem 2rem;
+	text-align: center;
+}
+.hero h1{
+    font-size: 2.5rem;
+}
+footer{
+	background: lightblue ;
+	color: black;
+	text-align: center;
+	padding: 1rem;
+}
+section{
+	text-align: center;
+	color: black;
+	background-color: #beb4e4;
+	border-radius: rem(0, 0);
+}
+
+.hamburger{
+	font-size: 1rem;
+	cursor: pointer;
+	position: absolute;
+}
+@media(max-width: 769px){
+	nav-links{
+		flex-direction: column;
+		background-color: #777;
+	}
+}
+
+
+.content-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+.content-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+.content-form input[type="text"],
+.content-form input[type="email"],
+.content-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+.content-form button[type="submit"] {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.content-form button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+}
+
+.logo {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  nav {
+    display: none;
+    flex-direction: column;
+    background-color: #444;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    padding: 10px;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+img{
+	border-radius: 6px;
+}
+
+
+
+
+
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            width: 85%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        /* Header & Navigation (Consistent with Homepage) */
+        header {
+            background: #0a4f78; /* IWB primary color */
+            color: #ffffff;
+            padding-top: 15px;
+            min-height: 70px;
+            border-bottom: #00796b 3px solid; /* Accent color */
+        }
+
+        header a {
+            color: #ffffff;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-size: 16px;
+        }
+
+        header ul {
+            list-style: none;
+        }
+
+        header li {
+            display: inline;
+            padding: 0 20px 0 20px;
+        }
+
+        header #branding {
+            float: left;
+        }
+
+        header #branding h1 {
+            margin: 0;
+        }
+
+        header nav {
+            float: right;
+            margin-top: 10px;
+        }
+
+        header .highlight, header .current a {
+            color: #00796b;
+            font-weight: bold;
+        }
+
+        header a:hover {
+            color: #cccccc;
+        }
+
+        /* Main Content & Page Title */
+        .main-content {
+            padding: 20px 0;
+        }
+
+        h1 {
+            color: #0a4f78;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #00796b;
+            padding-bottom: 10px;
+        }
+
+        /* Service List Styling (Cards) */
+        .service-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .service-card {
+            flex: 1;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            min-width: 250px;
+            max-width: 350px;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h2 {
+            color: #00796b;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Footer (Consistent with Homepage) */
+        footer {
+            background: #0a4f78;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+            border-top: #00796b 3px solid;
+        }
+
+
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.nav-button {
+    display: inline-block; /* Allows setting padding, margin, height, and width */
+    padding: 10px 20px;
+    margin: 10px 5px;
+    text-decoration: none; /* Removes the default underline */
+    color: #ffffff; /* White text color */
+    background-color: #00796b; /* IWB accent color (teal) */
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.nav-button:hover {
+    background-color: #0a4f78; /* IWB primary color (dark blue) on hover */
+}
+
+
+
+
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c3e50;
+    }
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
